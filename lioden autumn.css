@@ -1,73 +1,355 @@
 
-/* =================================
-   AUTUMN WOODLAND - LIODEN DEN CSS
-   ================================= */
+/* ==================================================
+   AUTUMN WOODLAND
+   LIODEN CUSTOM DEN THEME
+   ================================================== */
 
-/* COLOUR PALETTE */
+
+/* --------------------------------
+   1. COLOUR PALETTE
+   -------------------------------- */
+
 :root {
     --autumn-dark: #21140f;
     --autumn-brown: #382016;
+    --autumn-panel: #493020;
     --autumn-rust: #a74319;
     --autumn-orange: #d66b20;
     --autumn-gold: #e5a83c;
     --autumn-cream: #f5dfb5;
+    --autumn-olive: #667044;
+    --autumn-green: #38452b;
 }
 
-/* BACKGROUND */
+
+/* --------------------------------
+   2. BACKGROUND
+   -------------------------------- */
+
 body {
-    background-image: url('https://i.imgur.com/qN1EzCp.jpeg');
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-color: #21140f;
+    background-image: url('https://i.imgur.com/qN1EzCp.jpeg') !important;
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-color: var(--autumn-dark) !important;
+    color: var(--autumn-cream) !important;
 }
 
-/* MAIN PAGE */
+
+/* --------------------------------
+   3. MAIN PAGE CONTAINER
+   -------------------------------- */
+
+.container.main {
+    background: rgba(33, 20, 15, 0.94) !important;
+    border: 2px solid var(--autumn-rust) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.6) !important;
+}
+
 .main {
-    background: rgba(33, 20, 15, 0.88);
-    border: 2px solid #a74319;
-    border-radius: 8px;
+    background-color: transparent !important;
+    color: var(--autumn-cream) !important;
 }
 
-/* PAGE TEXT */
-body {
+/* Main left content */
+.col-md-9 {
+    background: rgba(38, 25, 18, 0.96) !important;
+    color: var(--autumn-cream) !important;
+}
+
+/* Right sidebar area */
+.col-md-3 {
+    background: rgba(56, 32, 22, 0.96) !important;
+    color: var(--autumn-cream) !important;
+}
+
+
+/* --------------------------------
+   4. TOP BAR
+   -------------------------------- */
+
+.topbar {
+    background: #382016 !important;
+    border-bottom: 2px solid var(--autumn-rust) !important;
+    color: var(--autumn-cream) !important;
+}
+
+.topbar a {
+    color: var(--autumn-gold) !important;
+}
+
+.topbar a:hover {
+    color: #ffffff !important;
+}
+
+
+/* --------------------------------
+   5. NAVIGATION BAR
+   -------------------------------- */
+
+.navbar {
+    background: #382016 !important;
+    border: none !important;
+    border-bottom: 2px solid var(--autumn-rust) !important;
+    border-radius: 0 !important;
+}
+
+.navbar-default {
+    background: #382016 !important;
+    border-color: var(--autumn-rust) !important;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: var(--autumn-cream) !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+    background: #a74319 !important;
+    color: #ffffff !important;
+}
+
+
+/* --------------------------------
+   6. BREADCRUMB
+   -------------------------------- */
+
+.breadcrumb {
+    background: #493020 !important;
+    border: 1px solid var(--autumn-rust) !important;
+    border-radius: 5px !important;
+    color: var(--autumn-cream) !important;
+}
+
+.breadcrumb a {
+    color: var(--autumn-gold) !important;
+}
+
+.breadcrumb > .active {
+    color: var(--autumn-cream) !important;
+}
+
+
+/* --------------------------------
+   7. SIDEBAR PANELS
+   -------------------------------- */
+
+.panel {
+    background: #382016 !important;
+    border: 1px solid var(--autumn-rust) !important;
+    border-radius: 7px !important;
+    color: var(--autumn-cream) !important;
+    box-shadow: 0 3px 9px rgba(0,0,0,0.35) !important;
+}
+
+.panel-heading {
+    background: #58301c !important;
+    border-color: var(--autumn-rust) !important;
+    color: var(--autumn-gold) !important;
+}
+
+.panel-title {
+    color: var(--autumn-gold) !important;
+}
+
+.panel-body {
+    background: #382016 !important;
+    color: var(--autumn-cream) !important;
+}
+
+
+/* --------------------------------
+   8. NOTIFICATIONS
+   -------------------------------- */
+
+.alert {
+    border-radius: 5px !important;
+}
+
+.alert-success {
+    background: #38452b !important;
+    border: 1px solid #788044 !important;
+    color: #f5dfb5 !important;
+}
+
+.alert-info {
+    background: #493020 !important;
+    border: 1px solid #a74319 !important;
+    color: #f5dfb5 !important;
+}
+
+.alert-warning {
+    background: #65421f !important;
+    border: 1px solid #e5a83c !important;
+    color: #f5dfb5 !important;
+}
+
+.alert-danger {
+    background: #682b20 !important;
+    border: 1px solid #a74319 !important;
+    color: #f5dfb5 !important;
+}
+
+
+/* --------------------------------
+   9. HEADINGS
+   -------------------------------- */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--autumn-gold) !important;
+    text-shadow: 1px 2px 4px #160b06;
+}
+
+h3 {
+    color: var(--autumn-orange) !important;
+}
+
+
+/* --------------------------------
+   10. LINKS
+   -------------------------------- */
+
+a,
+a:visited {
+    color: var(--autumn-gold) !important;
+    transition: color 0.2s ease;
+}
+
+a:hover,
+a:focus {
+    color: #ffb35c !important;
+    text-decoration: none !important;
+}
+
+
+/* --------------------------------
+   11. TABLES
+   -------------------------------- */
+
+.table {
+    background: #382016 !important;
+    color: var(--autumn-cream) !important;
+    border-color: #704327 !important;
+}
+
+.table > tbody > tr > td,
+.table > tbody > tr > th {
+    background: #382016 !important;
+    color: var(--autumn-cream) !important;
+    border-color: #704327 !important;
+}
+
+.table .top {
+    background: #58301c !important;
+    color: var(--autumn-gold) !important;
+}
+
+.table .bottom {
+    background: #58301c !important;
+    color: var(--autumn-cream) !important;
+}
+
+.inner-table {
+    background: #493020 !important;
+    color: var(--autumn-cream) !important;
+}
+
+.inner-table .left,
+.inner-table .right {
+    background: #493020 !important;
+    color: var(--autumn-cream) !important;
+}
+
+
+/* --------------------------------
+   12. PROGRESS BARS
+   -------------------------------- */
+
+.progress {
+    background: #21140f !important;
+    border: 1px solid #704327 !important;
+    border-radius: 5px !important;
+}
+
+.progress-bar {
+    background: #c47725 !important;
+}
+
+.progress-bar-success {
+    background: #788044 !important;
+}
+
+.progress-bar-info {
+    background: #d66b20 !important;
+}
+
+.progress-bar-warning {
+    background: #e5a83c !important;
+}
+
+.progress-bar-danger {
+    background: #a74319 !important;
+}
+
+
+/* --------------------------------
+   13. BUTTONS
+   -------------------------------- */
+
+.btn {
+    background: #58301c !important;
+    border: 1px solid #a74319 !important;
+    color: #f5dfb5 !important;
+    border-radius: 5px !important;
+}
+
+.btn:hover,
+.btn:focus {
+    background: #a74319 !important;
+    border-color: #e5a83c !important;
+    color: #ffffff !important;
+}
+
+.btn-default {
+    background: #493020 !important;
+    color: #f5dfb5 !important;
+}
+
+
+/* --------------------------------
+   14. INPUT FIELDS
+   -------------------------------- */
+
+input,
+textarea,
+select,
+.form-control {
+    background: #21140f !important;
+    color: #f5dfb5 !important;
+    border: 1px solid #a74319 !important;
+    border-radius: 4px !important;
+}
+
+.form-control:focus {
+    border-color: #e5a83c !important;
+    box-shadow: 0 0 5px rgba(229,168,60,0.5) !important;
+}
+
+
+/* --------------------------------
+   15. GENERAL TEXT
+   -------------------------------- */
+
+p, td, th, label, small {
     color: var(--autumn-cream);
 }
 
-a, a:visited {
-    color: var(--autumn-gold);
-    transition: color 0.3s ease;
-}
 
-a:hover {
-    color: #ffb35c;
-    text-decoration: none;
-}
-
-/* PAGE HEADINGS */
-h1, h2, h3 {
-    color: var(--autumn-gold);
-    text-shadow: 2px 2px 4px #160b06;
-}
-
-/* NAVIGATION */
-.topbar {
-    background: #382016;
-    border-bottom: 2px solid #a74319;
-    color: #f5dfb5;
-}
-
-/* SIDEBAR */
-.sidebar {
-    background: rgba(56, 32, 22, 0.95);
-    border: 1px solid #a74319;
-    border-radius: 6px;
-}
-
-/* =================================
-   SCROLLABLE TEXT BOXES
-   ================================= */
+/* --------------------------------
+   16. SCROLLABLE TEXT BOXES
+   -------------------------------- */
 
 .autumn-container {
     display: flex;
@@ -86,8 +368,8 @@ h1, h2, h3 {
     overflow-y: auto;
     overflow-x: hidden;
 
-    background: rgba(33, 20, 15, 0.92);
-    color: #f5dfb5;
+    background: rgba(33, 20, 15, 0.96) !important;
+    color: #f5dfb5 !important;
 
     border: 2px solid #a74319;
     border-radius: 9px;
@@ -96,19 +378,17 @@ h1, h2, h3 {
     text-align: left;
     line-height: 1.6;
 
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
 }
 
-/* BOX HEADINGS */
 .autumn-box h3 {
     text-align: center;
-    color: #e5a83c;
+    color: #e5a83c !important;
     border-bottom: 1px solid #a74319;
     padding-bottom: 9px;
     margin-top: 0;
 }
 
-/* SCROLLBAR */
 .autumn-box::-webkit-scrollbar {
     width: 7px;
 }
@@ -127,9 +407,28 @@ h1, h2, h3 {
     background: #e5a83c;
 }
 
-/* RESPONSIVE BOXES */
+
+/* --------------------------------
+   17. RESPONSIVE DESIGN
+   -------------------------------- */
+
 @media screen and (max-width: 700px) {
     .autumn-box {
         width: 90%;
     }
+
+    .col-md-9,
+    .col-md-3 {
+        width: 100%;
+    }
+}
+
+
+/* --------------------------------
+   18. TEXT SELECTION
+   -------------------------------- */
+
+::selection {
+    background: #a74319;
+    color: #ffffff;
 }
