@@ -1,0 +1,135 @@
+
+/* =================================
+   AUTUMN WOODLAND - LIODEN DEN CSS
+   ================================= */
+
+/* COLOUR PALETTE */
+:root {
+    --autumn-dark: #21140f;
+    --autumn-brown: #382016;
+    --autumn-rust: #a74319;
+    --autumn-orange: #d66b20;
+    --autumn-gold: #e5a83c;
+    --autumn-cream: #f5dfb5;
+}
+
+/* BACKGROUND */
+body {
+    background-image: url('https://imgur.com/qN1EzCp');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #21140f;
+}
+
+/* MAIN PAGE */
+.main {
+    background: rgba(33, 20, 15, 0.88);
+    border: 2px solid #a74319;
+    border-radius: 8px;
+}
+
+/* PAGE TEXT */
+body {
+    color: var(--autumn-cream);
+}
+
+a, a:visited {
+    color: var(--autumn-gold);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffb35c;
+    text-decoration: none;
+}
+
+/* PAGE HEADINGS */
+h1, h2, h3 {
+    color: var(--autumn-gold);
+    text-shadow: 2px 2px 4px #160b06;
+}
+
+/* NAVIGATION */
+.topbar {
+    background: #382016;
+    border-bottom: 2px solid #a74319;
+    color: #f5dfb5;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: rgba(56, 32, 22, 0.95);
+    border: 1px solid #a74319;
+    border-radius: 6px;
+}
+
+/* =================================
+   SCROLLABLE TEXT BOXES
+   ================================= */
+
+.autumn-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 18px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.autumn-box {
+    box-sizing: border-box;
+    width: 46%;
+    height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background: rgba(33, 20, 15, 0.92);
+    color: #f5dfb5;
+
+    border: 2px solid #a74319;
+    border-radius: 9px;
+
+    padding: 16px;
+    text-align: left;
+    line-height: 1.6;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* BOX HEADINGS */
+.autumn-box h3 {
+    text-align: center;
+    color: #e5a83c;
+    border-bottom: 1px solid #a74319;
+    padding-bottom: 9px;
+    margin-top: 0;
+}
+
+/* SCROLLBAR */
+.autumn-box::-webkit-scrollbar {
+    width: 7px;
+}
+
+.autumn-box::-webkit-scrollbar-track {
+    background: #21140f;
+    border-radius: 10px;
+}
+
+.autumn-box::-webkit-scrollbar-thumb {
+    background: #a74319;
+    border-radius: 10px;
+}
+
+.autumn-box::-webkit-scrollbar-thumb:hover {
+    background: #e5a83c;
+}
+
+/* RESPONSIVE BOXES */
+@media screen and (max-width: 700px) {
+    .autumn-box {
+        width: 90%;
+    }
+}
